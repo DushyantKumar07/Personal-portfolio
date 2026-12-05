@@ -49,7 +49,6 @@ export default function Contact() {
       handle: "in/dushyantkumar",
       href: "https://www.linkedin.com/in/dushyant-kumar-650521321/",
     },
-    ,
     {
       label: "Email",
       handle: "hello@dushyantkumar.dev",

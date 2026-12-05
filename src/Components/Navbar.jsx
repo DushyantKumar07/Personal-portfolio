@@ -94,7 +94,7 @@ export default function Navbar() {
 
       <nav className={`navbar${scrolled ? " scrolled" : ""}`}>
         <div className="nav-inner">
-          <a className="logo" onClick={() => scrollTo("hero")}>
+          <a href="#contact" className="logo" onClick={() => scrollTo("hero")}>
             Dushyant Kumar<span>.</span>
           </a>
           <ul className="nav-links">
